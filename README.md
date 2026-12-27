@@ -4,7 +4,7 @@ A learning game for young children on Android TV, phones and tablets (Android 5.
 
 ABC letters, numbers 1-10, colours, shapes, animals and balloon pop, with spoken words using the device's text-to-speech.
 
-More games: [Robo Run](RoboRun/) - a jump-and-learn adventure.
+More games: [Robo Run](RoboRun/) - a jump-and-learn adventure. [Bubble Tank](BubbleTank/) - a drive-and-learn maze game.
 
 ## Screenshots
 
