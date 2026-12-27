@@ -7,6 +7,7 @@ Learning games for young children, for Android TV, phones and tablets (Android 5
 | Little Stars Learning | ABC, numbers, colours, shapes, animals | [LittleStars.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/LittleStars/LittleStars.apk) | [LittleStars](https://github.com/sohailhex/Kids-and-learning-games/tree/main/LittleStars) |
 | Robo Run | Counting, ABC, colours, shapes, animal sounds | [RoboRun.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/RoboRun/RoboRun.apk) | [RoboRun](https://github.com/sohailhex/Kids-and-learning-games/tree/main/RoboRun) |
 | Bubble Tank | Numbers, ABC, colours, shapes | [BubbleTank.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/BubbleTank/BubbleTank.apk) | [BubbleTank](https://github.com/sohailhex/Kids-and-learning-games/tree/main/BubbleTank) |
+| Karate Stars | Counting, ABC, colours, shapes, animal sounds | [KarateStars.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/KarateStars/KarateStars.apk) | [KarateStars](https://github.com/sohailhex/Kids-and-learning-games/tree/main/KarateStars) |
 
 ## Little Stars Learning
 
@@ -46,6 +47,19 @@ A toy tank maze game. Drive around, break toy blocks and shoot a bubble at the r
 |---|---|
 | ![Bubble Tank menu](BubbleTank/screenshots/menu.png) | ![Bubble Tank numbers](BubbleTank/screenshots/numbers.png) |
 | ![Bubble Tank abc](BubbleTank/screenshots/abc.png) | ![Bubble Tank colours](BubbleTank/screenshots/colours.png) |
+
+## Karate Stars
+
+Big cartoon champions practise karate. Pick a champion, answer the question and watch the kick land on a padded shield. Lessons: counting, ABC, colours, shapes and animal sounds.
+
+**TV remote:** Left and Right choose, OK kicks.
+
+[Download APK](https://github.com/sohailhex/Kids-and-learning-games/raw/main/KarateStars/KarateStars.apk) · [Source code and details](https://github.com/sohailhex/Kids-and-learning-games/tree/main/KarateStars)
+
+| | |
+|---|---|
+| ![Karate Stars champions](KarateStars/screenshots/champions.png) | ![Karate Stars lessons](KarateStars/screenshots/lessons.png) |
+| ![Karate Stars letters](KarateStars/screenshots/abc.png) | ![Karate Stars kick](KarateStars/screenshots/kick.png) |
 
 ## How to install
 
