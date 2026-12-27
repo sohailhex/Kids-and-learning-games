@@ -4,6 +4,24 @@ A learning game for young children on Android TV, phones and tablets (Android 5.
 
 ABC letters, numbers 1-10, colours, shapes, animals and balloon pop, with spoken words using the device's text-to-speech.
 
+## Screenshots
+
+![home](screenshots/home.png)
+
+![abc](screenshots/abc.png)
+
+![numbers](screenshots/numbers.png)
+
+![number-quiz](screenshots/number-quiz.png)
+
+![colours](screenshots/colours.png)
+
+![shape-quiz](screenshots/shape-quiz.png)
+
+![animals](screenshots/animals.png)
+
+![balloon-pop](screenshots/balloon-pop.png)
+
 ## Install
 
 Download `LittleStars.apk`, open it on the device and allow installation from unknown apps if asked.
