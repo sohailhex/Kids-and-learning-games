@@ -1,0 +1,54 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=1280, user-scalable=no">
+<style>
+@font-face{font-family:F;font-weight:500;src:url(fredoka-latin-500-normal.woff2)}
+@font-face{font-family:F;font-weight:700;src:url(fredoka-latin-700-normal.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden;background:#1b1e4b}
+body{font-family:F,sans-serif;color:#2b2a55;user-select:none}
+#stage{position:absolute;left:0;top:0;width:1280px;height:720px;overflow:hidden;transform-origin:0 0}
+#bg{position:absolute;left:0;top:0;width:1280px;height:720px;background:linear-gradient(#6fd0ff,#c9efff 70%,#e9fbff)}
+.cloud{position:absolute;width:150px;opacity:.85;animation:drift 60s linear infinite}
+@keyframes drift{from{transform:translateX(-200px)}to{transform:translateX(1400px)}}
+.hill{position:absolute;border-radius:50%;background:#7ed957}
+#screen{position:absolute;left:0;top:0;width:1280px;height:720px}
+.abs{position:absolute;text-align:center}
+.title{left:0;top:22px;width:1280px;font-size:54px;font-weight:700;color:#fff;text-shadow:0 5px 0 #2f7fc4}
+.stars{position:absolute;right:40px;top:30px;background:#fff;border-radius:40px;padding:6px 22px;font-size:32px;font-weight:700;box-shadow:0 5px 0 rgba(0,0,0,.15)}
+.stars img{width:34px;height:34px;vertical-align:-5px;margin-right:8px}
+.f{box-shadow:0 8px 0 rgba(0,0,0,.18);transition:transform .15s;border:8px solid transparent}
+.f.on{transform:scale(1.08);border-color:#ffd60a;box-shadow:0 0 0 6px #fff,0 16px 30px rgba(0,0,0,.35);z-index:5}
+.tile{width:350px;height:250px;border-radius:44px;color:#fff;font-size:40px;font-weight:700;text-shadow:0 3px 0 rgba(0,0,0,.25)}
+.tile img{display:block;width:140px;height:140px;margin:20px auto 6px}
+.tab{width:230px;height:76px;border-radius:40px;background:#fff;font-size:36px;font-weight:700;line-height:60px;top:108px}
+.tab.sel{background:#2b2a55;color:#fff}
+.card{left:240px;top:215px;width:800px;height:430px;border-radius:50px;background:#fff}
+.arrow{top:375px;width:110px;height:110px;border-radius:60px;background:#fff;font-size:70px;font-weight:700;line-height:96px;box-shadow:0 8px 0 rgba(0,0,0,.18)}
+.big{font-size:230px;font-weight:700;line-height:260px}
+.word{font-size:64px;font-weight:700}
+.pop{animation:pop .5s ease-out}
+@keyframes pop{0%{transform:scale(.4)}70%{transform:scale(1.12)}100%{transform:scale(1)}}
+.choice{top:300px;width:330px;height:330px;border-radius:50px;background:#fff}
+.choice svg,.choice img{position:absolute;left:47px;top:47px;width:220px;height:220px}
+.choice .letter{position:absolute;left:0;top:30px;width:314px;font-size:200px;font-weight:700;line-height:250px}
+.ask{left:190px;top:202px;width:900px;height:74px;border-radius:40px;background:#fff7d1;font-size:42px;font-weight:700;line-height:74px}
+.shake{animation:shake .5s}
+@keyframes shake{25%{margin-left:-18px}75%{margin-left:18px}}
+.hint{left:0;top:674px;width:1280px;font-size:24px;color:#1d4b2a;font-weight:700}
+.fly{position:absolute;width:44px;height:44px;z-index:20;animation:fly 1.3s ease-out forwards}
+@keyframes fly{to{transform:translate(var(--x),var(--y)) rotate(360deg);opacity:0}}
+.balloon{position:absolute;width:180px;height:215px;border-radius:50%;text-align:center;font-size:110px;font-weight:700;line-height:205px;color:#fff;text-shadow:0 4px 0 rgba(0,0,0,.25);border:8px solid transparent}
+.balloon:after{content:"";position:absolute;left:80px;top:205px;width:3px;height:70px;background:#667}
+.balloon.on{border-color:#ffd60a;box-shadow:0 0 0 6px #fff}
+</style></head><body>
+<div id="stage">
+ <div id="bg">
+  <img class="cloud" src="img/2601.svg" style="top:90px">
+  <img class="cloud" src="img/2601.svg" style="top:210px;width:100px;animation-delay:-32s">
+  <div class="hill" style="left:-200px;top:610px;width:900px;height:300px"></div>
+  <div class="hill" style="left:520px;top:640px;width:1000px;height:300px;background:#5fc74a"></div>
+ </div>
+ <div id="screen"></div>
+</div>
+<script src="game.js"></script>
+</body></html>
