@@ -1,52 +1,56 @@
-# Little Stars Learning
+# Kids and Learning Games
 
-A learning game for young children on Android TV, phones and tablets (Android 5.0+).
+Learning games for young children, for Android TV, phones and tablets (Android 5.0+).
 
-ABC letters, numbers 1-10, colours, shapes, animals and balloon pop, with spoken words using the device's text-to-speech.
+| Game | What the child learns | Download | Folder |
+|---|---|---|---|
+| Little Stars Learning | ABC, numbers, colours, shapes, animals | [LittleStars.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/LittleStars/LittleStars.apk) | [LittleStars](https://github.com/sohailhex/Kids-and-learning-games/tree/main/LittleStars) |
+| Robo Run | Counting, ABC, colours, shapes, animal sounds | [RoboRun.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/RoboRun/RoboRun.apk) | [RoboRun](https://github.com/sohailhex/Kids-and-learning-games/tree/main/RoboRun) |
+| Bubble Tank | Numbers, ABC, colours, shapes | [BubbleTank.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/BubbleTank/BubbleTank.apk) | [BubbleTank](https://github.com/sohailhex/Kids-and-learning-games/tree/main/BubbleTank) |
 
-More games: [Robo Run](RoboRun/) - a jump-and-learn adventure. [Bubble Tank](BubbleTank/) - a drive-and-learn maze game.
+## Little Stars Learning
 
-## Screenshots
+Picture cards and quizzes for letters, numbers, colours, shapes and animals, plus a balloon pop game.
 
-![home](screenshots/home.png)
+**TV remote:** Arrows move, OK selects, Up switches between Learn and Play.
 
-![abc](screenshots/abc.png)
+[Download APK](https://github.com/sohailhex/Kids-and-learning-games/raw/main/LittleStars/LittleStars.apk) · [Source code and details](https://github.com/sohailhex/Kids-and-learning-games/tree/main/LittleStars)
 
-![numbers](screenshots/numbers.png)
+| | |
+|---|---|
+| ![Little Stars Learning home](LittleStars/screenshots/home.png) | ![Little Stars Learning abc](LittleStars/screenshots/abc.png) |
+| ![Little Stars Learning numbers](LittleStars/screenshots/numbers.png) | ![Little Stars Learning balloon-pop](LittleStars/screenshots/balloon-pop.png) |
 
-![number-quiz](screenshots/number-quiz.png)
+## Robo Run
 
-![colours](screenshots/colours.png)
+A jumping adventure with Beep the robot. Jump over obstacles, collect stars and hit the block with the right answer. Levels: counting, ABC, colours, shapes and animal sounds.
 
-![shape-quiz](screenshots/shape-quiz.png)
+**TV remote:** Right walks, OK jumps, Down stops.
 
-![animals](screenshots/animals.png)
+[Download APK](https://github.com/sohailhex/Kids-and-learning-games/raw/main/RoboRun/RoboRun.apk) · [Source code and details](https://github.com/sohailhex/Kids-and-learning-games/tree/main/RoboRun)
 
-![balloon-pop](screenshots/balloon-pop.png)
+| | |
+|---|---|
+| ![Robo Run menu](RoboRun/screenshots/menu.png) | ![Robo Run counting](RoboRun/screenshots/counting.png) |
+| ![Robo Run abc](RoboRun/screenshots/abc.png) | ![Robo Run animals](RoboRun/screenshots/animals.png) |
 
-## Install
+## Bubble Tank
 
-Download `LittleStars.apk`, open it on the device and allow installation from unknown apps if asked.
+A toy tank maze game. Drive around, break toy blocks and shoot a bubble at the right answer. Missions: numbers, ABC, colours and shapes.
 
-## Controls
+**TV remote:** Arrows drive, OK shoots.
 
-- TV remote: arrows move, OK selects, Up switches between Learn and Play, Back returns home.
-- Phone or tablet: tap; use Back to return home.
+[Download APK](https://github.com/sohailhex/Kids-and-learning-games/raw/main/BubbleTank/BubbleTank.apk) · [Source code and details](https://github.com/sohailhex/Kids-and-learning-games/tree/main/BubbleTank)
 
-## Build from source
+| | |
+|---|---|
+| ![Bubble Tank menu](BubbleTank/screenshots/menu.png) | ![Bubble Tank numbers](BubbleTank/screenshots/numbers.png) |
+| ![Bubble Tank abc](BubbleTank/screenshots/abc.png) | ![Bubble Tank colours](BubbleTank/screenshots/colours.png) |
 
-The game is in `assets/` (HTML and JavaScript), wrapped by `src/com/kids/littlestars/MainActivity.java`.
+## How to install
 
-On Ubuntu 24.04:
-
-```sh
-sudo apt-get install default-jdk aapt apksigner zipalign dalvik-exchange android-sdk-platform-23
-bash build.sh
-```
-
-The APK is written to `out/LittleStars.apk`. If there is no `release.keystore`, the script creates one. An APK signed with a new key cannot update an installed copy signed with another key, so uninstall the old app first.
+Copy the APK to the TV or phone, open it, allow installation from unknown apps if asked, then choose Install.
 
 ## Credits
 
-- Pictures: [Twemoji](https://github.com/jdecked/twemoji) graphics, CC BY 4.0
-- Font: Fredoka, SIL Open Font License 1.1
+Pictures: Twemoji (CC BY 4.0). Font: Fredoka (SIL OFL 1.1).
