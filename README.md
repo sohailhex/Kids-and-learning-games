@@ -8,6 +8,7 @@ Learning games for young children, for Android TV, phones and tablets (Android 5
 | Robo Run | Counting, ABC, colours, shapes, animal sounds | [RoboRun.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/RoboRun/RoboRun.apk) | [RoboRun](https://github.com/sohailhex/Kids-and-learning-games/tree/main/RoboRun) |
 | Bubble Tank | Numbers, ABC, colours, shapes | [BubbleTank.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/BubbleTank/BubbleTank.apk) | [BubbleTank](https://github.com/sohailhex/Kids-and-learning-games/tree/main/BubbleTank) |
 | Karate Stars | Counting, ABC, colours, shapes, animal sounds | [KarateStars.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/KarateStars/KarateStars.apk) | [KarateStars](https://github.com/sohailhex/Kids-and-learning-games/tree/main/KarateStars) |
+| Puzzle Garden | Memory, picture puzzles, logic | [PuzzleGarden.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/PuzzleGarden/PuzzleGarden.apk) | [PuzzleGarden](https://github.com/sohailhex/Kids-and-learning-games/tree/main/PuzzleGarden) |
 
 ## Little Stars Learning
 
@@ -60,6 +61,19 @@ Big cartoon champions practise karate. Pick a champion, answer the question and 
 |---|---|
 | ![Karate Stars champions](KarateStars/screenshots/champions.png) | ![Karate Stars lessons](KarateStars/screenshots/lessons.png) |
 | ![Karate Stars letters](KarateStars/screenshots/abc.png) | ![Karate Stars kick](KarateStars/screenshots/kick.png) |
+
+## Puzzle Garden
+
+Four gentle puzzles: memory cards, sliding pictures, a fruit Sudoku and an animal merge game.
+
+**TV remote:** arrows move or slide, OK selects.
+
+[Download APK](https://github.com/sohailhex/Kids-and-learning-games/raw/main/PuzzleGarden/PuzzleGarden.apk) · [Source code and details](https://github.com/sohailhex/Kids-and-learning-games/tree/main/PuzzleGarden)
+
+| | |
+|---|---|
+| ![Puzzle Garden menu](PuzzleGarden/screenshots/menu.png) | ![Memory](PuzzleGarden/screenshots/memory.png) |
+| ![Sliding](PuzzleGarden/screenshots/sliding.png) | ![Sudoku](PuzzleGarden/screenshots/sudoku.png) |
 
 ## How to install
 
