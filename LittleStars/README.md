@@ -49,3 +49,7 @@ The APK is written to `out/LittleStars.apk`. If there is no `release.keystore`, 
 
 - Pictures: [Twemoji](https://github.com/jdecked/twemoji) graphics, CC BY 4.0
 - Font: Fredoka, SIL Open Font License 1.1
+
+## Exit
+
+Press the red Exit button on the menu and confirm. With the TV remote, press Down on the menu to reach it, or press Back on the menu.

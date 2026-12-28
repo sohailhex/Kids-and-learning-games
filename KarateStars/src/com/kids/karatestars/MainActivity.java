@@ -48,6 +48,13 @@ public class MainActivity extends Activity {
 
     private class Bridge {
         @JavascriptInterface
+        public void exit() {
+            runOnUiThread(new Runnable() {
+                @Override public void run() { finishAndRemoveTask(); }
+            });
+        }
+
+        @JavascriptInterface
         public void speak(String text) {
             speakAs(text, 1.15f, 0.9f, false);
         }

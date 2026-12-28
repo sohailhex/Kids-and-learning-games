@@ -48,6 +48,13 @@ public class MainActivity extends Activity {
 
     private class Bridge {
         @JavascriptInterface
+        public void exit() {
+            runOnUiThread(new Runnable() {
+                @Override public void run() { finishAndRemoveTask(); }
+            });
+        }
+
+        @JavascriptInterface
         public void speak(String text) {
             if (ttsReady) tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, "u");
         }

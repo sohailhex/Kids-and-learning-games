@@ -27,3 +27,7 @@ In a song, the remote's highlight jumps to the next note, so pressing OK repeate
 ![guitar](screenshots/guitar.png)
 
 Instrument samples: [tonejs-instruments](https://github.com/nbrosowsky/tonejs-instruments), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), shortened and converted to mono. Font: Fredoka (SIL OFL 1.1).
+
+## Exit
+
+Press the red Exit button on the menu and confirm. With the TV remote, press Down on the menu to reach it, or press Back on the menu.

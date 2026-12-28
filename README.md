@@ -87,6 +87,10 @@ A piano with moving keys and follow-along songs, and a guitar with six chords. W
 | ![Music Room menu](MusicRoom/screenshots/menu.png) | ![Piano](MusicRoom/screenshots/piano.png) |
 | ![Piano chord](MusicRoom/screenshots/piano_chord.png) | ![Guitar](MusicRoom/screenshots/guitar.png) |
 
+## Exit
+
+Every game has a red Exit button on its menu that asks before closing. With the TV remote, press Back on the menu.
+
 ## How to install
 
 Copy the APK to the TV or phone, open it, allow installation from unknown apps if asked, then choose Install.

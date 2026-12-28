@@ -31,3 +31,7 @@ Install `RoboRun.apk`, or build it with `bash build.sh` (same requirements as th
 ![level-complete](screenshots/level-complete.png)
 
 Pictures: Twemoji (CC BY 4.0). Font: Fredoka (SIL OFL 1.1). The robot, scenery, music and sound effects are original to this project.
+
+## Exit
+
+Press the red Exit button on the menu and confirm. With the TV remote, press Down on the menu to reach it, or press Back on the menu.
