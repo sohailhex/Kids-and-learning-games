@@ -9,6 +9,7 @@ Learning games for young children, for Android TV, phones and tablets (Android 5
 | Bubble Tank | Numbers, ABC, colours, shapes | [BubbleTank.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/BubbleTank/BubbleTank.apk) | [BubbleTank](https://github.com/sohailhex/Kids-and-learning-games/tree/main/BubbleTank) |
 | Karate Stars | Counting, ABC, colours, shapes, animal sounds | [KarateStars.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/KarateStars/KarateStars.apk) | [KarateStars](https://github.com/sohailhex/Kids-and-learning-games/tree/main/KarateStars) |
 | Puzzle Garden | Memory, picture puzzles, logic | [PuzzleGarden.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/PuzzleGarden/PuzzleGarden.apk) | [PuzzleGarden](https://github.com/sohailhex/Kids-and-learning-games/tree/main/PuzzleGarden) |
+| Little Music Room | Piano and guitar | [MusicRoom.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/MusicRoom/MusicRoom.apk) | [MusicRoom](https://github.com/sohailhex/Kids-and-learning-games/tree/main/MusicRoom) |
 
 ## Little Stars Learning
 
@@ -75,10 +76,21 @@ Four gentle puzzles: memory cards, sliding pictures, a fruit Sudoku and an anima
 | ![Puzzle Garden menu](PuzzleGarden/screenshots/menu.png) | ![Memory](PuzzleGarden/screenshots/memory.png) |
 | ![Sliding](PuzzleGarden/screenshots/sliding.png) | ![Sudoku](PuzzleGarden/screenshots/sudoku.png) |
 
+## Little Music Room
+
+A piano with moving keys and follow-along songs, and a guitar with six chords. Works with touch and with the TV remote.
+
+[Download APK](https://github.com/sohailhex/Kids-and-learning-games/raw/main/MusicRoom/MusicRoom.apk) · [Source code and details](https://github.com/sohailhex/Kids-and-learning-games/tree/main/MusicRoom)
+
+| | |
+|---|---|
+| ![Music Room menu](MusicRoom/screenshots/menu.png) | ![Piano](MusicRoom/screenshots/piano.png) |
+| ![Piano chord](MusicRoom/screenshots/piano_chord.png) | ![Guitar](MusicRoom/screenshots/guitar.png) |
+
 ## How to install
 
 Copy the APK to the TV or phone, open it, allow installation from unknown apps if asked, then choose Install.
 
 ## Credits
 
-Pictures: Twemoji (CC BY 4.0). Font: Fredoka (SIL OFL 1.1).
+Pictures: Twemoji (CC BY 4.0). Instrument samples: tonejs-instruments (CC BY 3.0). Font: Fredoka (SIL OFL 1.1).
