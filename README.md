@@ -10,6 +10,7 @@ Learning games for young children, for Android TV, phones and tablets (Android 5
 | Karate Stars | Counting, ABC, colours, shapes, animal sounds | [KarateStars.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/KarateStars/KarateStars.apk) | [KarateStars](https://github.com/sohailhex/Kids-and-learning-games/tree/main/KarateStars) |
 | Puzzle Garden | Memory, picture puzzles, logic | [PuzzleGarden.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/PuzzleGarden/PuzzleGarden.apk) | [PuzzleGarden](https://github.com/sohailhex/Kids-and-learning-games/tree/main/PuzzleGarden) |
 | Little Music Room | Piano and guitar | [MusicRoom.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/MusicRoom/MusicRoom.apk) | [MusicRoom](https://github.com/sohailhex/Kids-and-learning-games/tree/main/MusicRoom) |
+| Jungle Copter | Mouse control and aiming | [JungleCopter.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/JungleCopter/JungleCopter.apk) | [JungleCopter](https://github.com/sohailhex/Kids-and-learning-games/tree/main/JungleCopter) |
 
 ## Little Stars Learning
 
@@ -86,6 +87,17 @@ A piano with moving keys and follow-along songs, and a guitar with six chords. W
 |---|---|
 | ![Music Room menu](MusicRoom/screenshots/menu.png) | ![Piano](MusicRoom/screenshots/piano.png) |
 | ![Piano chord](MusicRoom/screenshots/piano_chord.png) | ![Guitar](MusicRoom/screenshots/guitar.png) |
+
+## Jungle Copter
+
+A helicopter game for a wireless mouse. Left click fires, right click sends a missile. Coins unlock super weapons, and animals just get a bubble bath.
+
+[Download APK](https://github.com/sohailhex/Kids-and-learning-games/raw/main/JungleCopter/JungleCopter.apk) · [Source code and details](https://github.com/sohailhex/Kids-and-learning-games/tree/main/JungleCopter)
+
+| | |
+|---|---|
+| ![Jungle Copter menu](JungleCopter/screenshots/menu.png) | ![Missile](JungleCopter/screenshots/missile.png) |
+| ![Sunset](JungleCopter/screenshots/sunset.png) | ![Night](JungleCopter/screenshots/night.png) |
 
 ## Exit
 
