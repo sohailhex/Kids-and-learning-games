@@ -107,6 +107,10 @@ Every game has a red Exit button on its menu that asks before closing. With the 
 
 Copy the APK to the TV or phone, open it, allow installation from unknown apps if asked, then choose Install.
 
+## Help improve the games
+
+Parents, teachers and developers are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md) or open an issue.
+
 ## Credits
 
 Pictures: Twemoji (CC BY 4.0). Instrument samples: tonejs-instruments (CC BY 3.0). Font: Fredoka (SIL OFL 1.1).
