@@ -11,6 +11,7 @@ Learning games for young children, for Android TV, phones and tablets (Android 5
 | Puzzle Garden | Memory, picture puzzles, logic | [PuzzleGarden.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/PuzzleGarden/PuzzleGarden.apk) | [PuzzleGarden](https://github.com/sohailhex/Kids-and-learning-games/tree/main/PuzzleGarden) |
 | Little Music Room | Piano and guitar | [MusicRoom.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/MusicRoom/MusicRoom.apk) | [MusicRoom](https://github.com/sohailhex/Kids-and-learning-games/tree/main/MusicRoom) |
 | Jungle Copter | Mouse control and aiming | [JungleCopter.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/JungleCopter/JungleCopter.apk) | [JungleCopter](https://github.com/sohailhex/Kids-and-learning-games/tree/main/JungleCopter) |
+| Duck Meadow | 3D bubble duck catching with mouse | [DuckMeadow.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/DuckMeadow/DuckMeadow.apk) | [DuckMeadow](https://github.com/sohailhex/Kids-and-learning-games/tree/main/DuckMeadow) |
 
 ## Little Stars Learning
 
@@ -99,6 +100,15 @@ A helicopter game for a wireless mouse. Left click fires, right click sends a mi
 | ![Jungle Copter menu](JungleCopter/screenshots/menu.png) | ![Missile](JungleCopter/screenshots/missile.png) |
 | ![Sunset](JungleCopter/screenshots/sunset.png) | ![Night](JungleCopter/screenshots/night.png) |
 
+## Duck Meadow
+
+Catch flying ducks and clay discs in a 3D meadow. Point with the red circle and click. [Folder](DuckMeadow)
+
+| | |
+|---|---|
+| ![Menu](DuckMeadow/screenshots/menu.png) | ![One duck](DuckMeadow/screenshots/one-duck.png) |
+| ![Two ducks](DuckMeadow/screenshots/two-ducks.png) | ![Clay discs](DuckMeadow/screenshots/clay-discs.png) |
+
 ## Exit
 
 Every game has a red Exit button on its menu that asks before closing. With the TV remote, press Back on the menu.
@@ -108,5 +118,7 @@ Every game has a red Exit button on its menu that asks before closing. With the 
 Copy the APK to the TV or phone, open it, allow installation from unknown apps if asked, then choose Install.
 
 ## Credits
+
+- Duck Meadow uses three.js (MIT).
 
 Pictures: Twemoji (CC BY 4.0). Instrument samples: tonejs-instruments (CC BY 3.0). Font: Fredoka (SIL OFL 1.1).
