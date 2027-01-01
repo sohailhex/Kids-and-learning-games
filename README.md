@@ -12,6 +12,7 @@ Learning games for young children, for Android TV, phones and tablets (Android 5
 | Little Music Room | Piano and guitar | [MusicRoom.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/MusicRoom/MusicRoom.apk) | [MusicRoom](https://github.com/sohailhex/Kids-and-learning-games/tree/main/MusicRoom) |
 | Jungle Copter | Mouse control and aiming | [JungleCopter.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/JungleCopter/JungleCopter.apk) | [JungleCopter](https://github.com/sohailhex/Kids-and-learning-games/tree/main/JungleCopter) |
 | Duck Meadow | 3D bubble duck catching with mouse | [DuckMeadow.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/DuckMeadow/DuckMeadow.apk) | [DuckMeadow](https://github.com/sohailhex/Kids-and-learning-games/tree/main/DuckMeadow) |
+| Plush Street Fight | 3D toy boxing, best of three | [PlushStreetFight.apk](https://github.com/sohailhex/Kids-and-learning-games/raw/main/PlushStreetFight/PlushStreetFight.apk) | [PlushStreetFight](https://github.com/sohailhex/Kids-and-learning-games/tree/main/PlushStreetFight) |
 
 ## Little Stars Learning
 
@@ -108,6 +109,15 @@ Catch flying ducks and clay discs in a 3D meadow. Point with the red circle and 
 |---|---|
 | ![Menu](DuckMeadow/screenshots/menu.png) | ![One duck](DuckMeadow/screenshots/one-duck.png) |
 | ![Two ducks](DuckMeadow/screenshots/two-ducks.png) | ![Clay discs](DuckMeadow/screenshots/clay-discs.png) |
+
+## Plush Street Fight
+
+Amina the chick against Hassam the penguin, with punches, kicks and head butts. [Folder](PlushStreetFight)
+
+| | |
+|---|---|
+| ![Menu](PlushStreetFight/screenshots/menu.png) | ![Kick](PlushStreetFight/screenshots/kick.png) |
+| ![Head butt](PlushStreetFight/screenshots/head-butt.png) | ![Champion](PlushStreetFight/screenshots/champion.png) |
 
 ## Exit
 
